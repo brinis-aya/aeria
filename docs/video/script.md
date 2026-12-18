@@ -7,7 +7,7 @@ incrustés (beaucoup de vidéos sont regardées sans le son).
 
 | # | Temps | À l'écran | Voix off | Texte incrusté |
 |---|---|---|---|---|
-| 1 | 0:00–0:08 | Plan large du Havre (photo libre de droits ou capture de la carte zoomée sur le port), puis le logo Aeria | « Au Havre, entre le port et la zone industrielle, l'air change d'heure en heure. » | **Aeria** · qualité de l'air en Normandie |
+| 1 | 0:00–0:08 | Plan large de Mostaganem (photo libre de droits ou capture de la carte zoomée sur le port), puis le logo Aeria | « À Mostaganem, entre le port et la zone industrielle, l'air change d'heure en heure. » | **Aeria** · qualité de l'air à Mostaganem |
 | 2 | 0:08–0:20 | Tableau de bord, page d'accueil : barres « observé » et « prévu demain » | « Aeria répond à une question simple : est-ce que l'air sera bon demain ? » | Indice observé et prévu à J+1 |
 | 3 | 0:20–0:38 | Carte : bascule « Observé / Prévu demain », survol d'une station, clic vers la page station, calendrier et graphique | « Trente-six stations officielles, six capteurs Aeria. Chaque indice est écrit en toutes lettres, avec le polluant responsable. » | 902 607 mesures · 36 stations |
 | 4 | 0:38–0:55 | Schéma d'architecture (`docs/architecture.svg`), zoom progressif module par module | « Derrière, sept modules : des capteurs MQTT, un pipeline de données ouvertes, un modèle de prévision, un back-office de maintenance, la sécurité et ce tableau de bord. » | 7 modules · 7 dépôts GitHub |

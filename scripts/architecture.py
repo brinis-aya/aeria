@@ -40,7 +40,7 @@ def zone(x, y, w, h, title, module):
 
 # ---------------------------------------------------------------- layout
 zone(20, 50, 470, 200, "Module 1 · capteurs IoT", 1)
-box(40, 80, 130, 64, "Capteurs ESP32", "SDS011 / SPS30, NO₂, O₃\n6 au Havre", 1)
+box(40, 80, 130, 64, "Capteurs ESP32", "SDS011 / SPS30, NO₂, O₃\n6 à Mostaganem", 1)
 box(200, 80, 120, 64, "Mosquitto", "MQTT QoS 1\nACL par capteur", 1)
 box(350, 80, 120, 64, "Ingestion", "Spring Boot\nvalidation, dédoublonnage", 1)
 box(200, 170, 270, 56, "PostgreSQL opérationnel", "mesures, santé des capteurs", 1)

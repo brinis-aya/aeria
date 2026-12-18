@@ -1,11 +1,15 @@
-# Aeria — open air-quality monitoring for Normandy
+# Aeria — open air-quality monitoring for Mostaganem
 
 [![Platform](https://github.com/brinis-aya/aeria/actions/workflows/ci.yml/badge.svg)](https://github.com/brinis-aya/aeria/actions/workflows/ci.yml)
 
-**Will the air be good tomorrow?** Aeria answers that question for Normandy, end to end: low-cost sensors
+**Will the air be good tomorrow?** Aeria answers that question end to end, for Mostaganem (Algeria): low-cost sensors
 over MQTT, official open data, a data warehouse, a next-day forecast of the French ATMO index, a maintenance
 back-office, a security analysis and a public dashboard. It is an open, tested, documented student project,
 split into seven modules.
+
+> The Aeria sensors are **simulated** around Mostaganem. No open air-quality data are published for
+> Mostaganem, so the real measurements, the warehouse and the ATMO forecast use the official open data of
+> **Normandy, France** (ATMO Normandie / LCSQA) as reference data.
 
 **▶ Live dashboard: <https://brinis-aya.github.io/aeria-dashboard/>**
 

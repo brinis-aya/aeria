@@ -1,6 +1,6 @@
 # Rapport de synthèse — projet Aeria
 
-**Aeria** — plateforme ouverte de surveillance de la qualité de l'air en Normandie
+**Aeria** — plateforme ouverte de surveillance de la qualité de l'air à Mostaganem
 Auteur : BRINIS Aya — novembre 2026
 Dépôt vitrine : <https://github.com/brinis-aya/aeria> · Tableau de bord : <https://brinis-aya.github.io/aeria-dashboard/>
 
@@ -8,8 +8,12 @@ Dépôt vitrine : <https://github.com/brinis-aya/aeria> · Tableau de bord : <ht
 
 ## 1. Le projet en une page
 
-**Question de départ** : *l'air sera-t-il bon demain au Havre ?* Y répondre sérieusement demande une chaîne
+**Question de départ** : *l'air sera-t-il bon demain à Mostaganem ?* Y répondre sérieusement demande une chaîne
 complète :
+
+Les capteurs Aeria sont simulés à Mostaganem. Faute de données ouvertes de qualité de l'air pour
+Mostaganem, les mesures réelles, l'entrepôt et la prévision s'appuient sur les données officielles de
+la **Normandie** (ATMO Normandie / LCSQA), utilisées comme données de référence.
 
 1. des mesures ;
 2. leur validation ;
