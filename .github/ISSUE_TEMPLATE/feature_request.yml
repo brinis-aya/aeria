@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest an improvement to the platform or one of its modules
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is missing or hard to do today, and for whom (resident, technician, reviewer...).
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed change
+      description: What you would like, and which module(s) it touches.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
