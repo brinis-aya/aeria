@@ -105,6 +105,11 @@ Certificates will be linked here once obtained.
 [`docs/rapport.md`](docs/rapport.md) (French): the project as a whole, what each module brought, lessons learnt,
 limits.
 
+## Contributing
+
+Issues and pull requests are welcome: see [`CONTRIBUTING.md`](CONTRIBUTING.md) for which repository a change
+belongs in and how to test it.
+
 ## Author
 
 BRINIS Aya. Licence MIT. Data: LCSQA / Geod'air (Licence Ouverte 2.0), Open-Meteo (CC BY 4.0), map ©
